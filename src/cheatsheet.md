@@ -32,11 +32,13 @@ gh pr create --fill                      # open a pull request
 | Rebase on main               | `git rebase origin/main`                |
 | Squash last N commits        | `git rebase -i HEAD~N`                  |
 | Fetch and prune              | `git fetch --prune`                     |
+| List remote branches         | `git ls-remote --heads origin`          |
 | Pull with rebase             | `git pull --rebase`                     |
 | First push                   | `git push -u origin <branch>`           |
 | Safe force-push              | `git push --force-with-lease`           |
 | Stash (incl. untracked)      | `git stash -u`                          |
 | Restore stash                | `git stash pop`                         |
+| Worktree from remote branch  | `git worktree add --track -b <branch> <path> origin/<branch>` |
 
 ## Undo
 

@@ -29,6 +29,13 @@ git fetch --all            # from all remotes
 git fetch --prune          # also remove branches deleted on the remote
 ```
 
+## List remote branches
+
+```sh
+git ls-remote --heads origin       # ask the remote directly (always current)
+git branch -r --list 'origin/*'    # from local tracking refs, as of the last fetch
+```
+
 ## Pull
 
 `git pull` is `git fetch` followed by a merge (or rebase) into the current

@@ -14,7 +14,23 @@ git worktree remove ../repo-hotfix
 git worktree prune                                # clean up deleted folders
 ```
 
-Notes:
+## From a remote branch
+
+Create a worktree with a local branch that tracks a remote branch, such as
+`origin/fix-1234`:
+
+```sh
+git fetch origin
+git worktree add --track -b fix-1234 ../repo-fix-1234 origin/fix-1234
+```
+
+Keep the `-b`: `git worktree add ../repo-fix-1234 origin/fix-1234` checks out
+the commit with a detached `HEAD` instead of creating a local branch.
+
+To find the branch name, see
+[List remote branches](remotes.md#list-remote-branches).
+
+## Notes
 
 - A branch can be checked out in only one worktree at a time.
 - Stashes, the reflog and config are shared across worktrees.
